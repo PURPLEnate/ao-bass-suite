@@ -5,6 +5,9 @@ on:
     branches: [main]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: windows-latest
@@ -35,3 +38,11 @@ jobs:
         with:
           name: AO-Bass-Suite-Windows-Installer
           path: dist/AO Bass Suite Setup.exe
+
+      - name: Publish as a release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $tag = "build-${{ github.run_number }}"
+          gh release create $tag "dist/AO Bass Suite Setup.exe" --title "AO Bass Suite (Windows) $tag" --notes "One-click VST3 installer for Windows (Reaper etc.)"
