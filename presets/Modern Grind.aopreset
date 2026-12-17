@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<AOBassDrive ir="stock:Nolly Blend" uiTab="1" presetName="Modern Grind">
+  <PARAM id="active" value="1.0"/>
+  <PARAM id="bite" value="1.0"/>
+  <PARAM id="blend" value="0.7232422232627869"/>
+  <PARAM id="cabLevel" value="3.576278686523438e-7"/>
+  <PARAM id="cabOn" value="1.0"/>
+  <PARAM id="drive" value="0.8752485513687134"/>
+  <PARAM id="eqOn" value="1.0"/>
+  <PARAM id="gateOn" value="1.0"/>
+  <PARAM id="gateRelease" value="80.0"/>
+  <PARAM id="gateThresh" value="-54.09999847412109"/>
+  <PARAM id="growl" value="0.0"/>
+  <PARAM id="hpFreq" value="33.07271194458008"/>
+  <PARAM id="hpOn" value="1.0"/>
+  <PARAM id="hsFreq" value="4447.88134765625"/>
+  <PARAM id="hsGain" value="4.000000476837158"/>
+  <PARAM id="inTrim" value="3.576278686523438e-7"/>
+  <PARAM id="level" value="0.5"/>
+  <PARAM id="lpFreq" value="13578.078125"/>
+  <PARAM id="lpOn" value="0.0"/>
+  <PARAM id="lsFreq" value="99.63166809082031"/>
+  <PARAM id="lsGain" value="4.40000057220459"/>
+  <PARAM id="mod" value="0.2392577975988388"/>
+  <PARAM id="outTrim" value="3.576278686523438e-7"/>
+  <PARAM id="p1Freq" value="495.6923217773438"/>
+  <PARAM id="p1Gain" value="-0.399999737739563"/>
+  <PARAM id="p1Q" value="0.9999999403953552"/>
+  <PARAM id="p2Freq" value="1719.987426757812"/>
+  <PARAM id="p2Gain" value="2.400000333786011"/>
+  <PARAM id="p2Q" value="0.5979974269866943"/>
+  <PARAM id="transpose" value="0.0"/>
+  <PARAM id="xoverComp" value="0.429964154958725"/>
+  <PARAM id="xoverFreq" value="120.7875213623047"/>
+  <PARAM id="xoverOn" value="1.0"/>
+  <PARAM id="cabBright" value="0.09599609673023224"/>
+  <PARAM id="cleanTone" value="0.3624511659145355"/>
+  <PARAM id="xoverLevel"/>
+</AOBassDrive>

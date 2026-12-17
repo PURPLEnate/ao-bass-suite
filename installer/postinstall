@@ -1,0 +1,5 @@
+#!/bin/bash
+# Make Logic rescan Audio Units after install.
+xattr -dr com.apple.quarantine "/Library/Audio/Plug-Ins/Components/AO Bass Suite.component" 2>/dev/null || true
+killall -9 AudioComponentRegistrar 2>/dev/null || true
+exit 0

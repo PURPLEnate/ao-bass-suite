@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<AOBassDrive ir="stock:Nolly Scoopy Doo" presetName="Rococo" uiTab="0">
+  <PARAM id="active" value="1.0"/>
+  <PARAM id="bite" value="1.0"/>
+  <PARAM id="blend" value="0.801562488079071"/>
+  <PARAM id="cabLevel" value="0.0"/>
+  <PARAM id="cabOn" value="1.0"/>
+  <PARAM id="drive" value="0.421626478433609"/>
+  <PARAM id="eqOn" value="1.0"/>
+  <PARAM id="gateOn" value="1.0"/>
+  <PARAM id="gateRelease" value="80.0"/>
+  <PARAM id="gateThresh" value="-60.0"/>
+  <PARAM id="growl" value="0.0"/>
+  <PARAM id="hpFreq" value="35.0"/>
+  <PARAM id="hpOn" value="1.0"/>
+  <PARAM id="hsFreq" value="3376.7109375"/>
+  <PARAM id="hsGain" value="-0.399999737739563"/>
+  <PARAM id="inTrim" value="0.0"/>
+  <PARAM id="level" value="0.5"/>
+  <PARAM id="lpFreq" value="12577.7021484375"/>
+  <PARAM id="lpOn" value="1.0"/>
+  <PARAM id="lsFreq" value="100.0000076293945"/>
+  <PARAM id="lsGain" value="2.682209014892578e-7"/>
+  <PARAM id="mod" value="0.2252308279275894"/>
+  <PARAM id="outTrim" value="0.0"/>
+  <PARAM id="p1Freq" value="401.5414428710938"/>
+  <PARAM id="p1Gain" value="-0.2999997437000275"/>
+  <PARAM id="p1Q" value="1.008073449134827"/>
+  <PARAM id="p2Freq" value="2713.63671875"/>
+  <PARAM id="p2Gain" value="1.600000262260437"/>
+  <PARAM id="p2Q" value="0.5315130352973938"/>
+  <PARAM id="transpose" value="0.0"/>
+  <PARAM id="transposeHQ" value="0.0"/>
+  <PARAM id="xoverComp" value="0.6163249015808105"/>
+  <PARAM id="xoverFreq" value="119.9999923706055"/>
+  <PARAM id="xoverOn" value="1.0"/>
+  <PARAM id="cabBright" value="0.2682780027389526"/>
+  <PARAM id="cleanTone" value="0.8113118410110474"/>
+  <PARAM id="xoverLevel"/>
+</AOBassDrive>
